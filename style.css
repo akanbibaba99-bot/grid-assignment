@@ -5,7 +5,7 @@
 
 body{
     background-color: #f5f7fa;
-    font-family: sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .first{
@@ -18,21 +18,23 @@ body{
 }
 
 .download{
-    padding: 10px 10px;
+    padding: 12px 30px;
     border-radius: 25px;
     border: none;
     background-color: #2eccb6;
     color: white;
-    font-size: 14px;
+    font-size: 12px;
+    box-shadow: 1px 2px 10px #2eccb6;
 }
 
 .for-me{
-    padding: 10px 10px;
+    padding: 12px 30px;
     border-radius: 25px;
     border: none;
     background-color: #6c7ae0;
-    font-size: 14px;
+    font-size: 12px;
     color: white;
+    box-shadow: 1px 2px 10px #6c7ae0;
 }
 
 .one h2{
@@ -106,4 +108,59 @@ p{
     align-items: center;
     text-align: center;
     padding: 90px 0px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 120px;
+    padding-bottom: 50px;
+    padding-top: 30px;
+    background-color: rgb(230, 233, 233);
+}
+
+.ten{
+    display: flex;
+}
+
+.gen{
+    display: flex;
+    gap: 150px;
+}
+
+.eleven{
+    display: flex;
+    gap: 30px;
+}
+
+.con{
+    color: #2eccb6;
+}
+
+@media (max-width:800px){
+
+    
+    .first{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center
+    }
+
+    .btn{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .card{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        text-align: center;
+    }
 }
